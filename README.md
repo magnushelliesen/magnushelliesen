@@ -64,6 +64,7 @@ I mostly use Python, but I'm also looking into learing one or two compiled langu
 	<code><a href="https://www.rust-lang.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/rust.png" alt="Rust" title="Rust"/></a></code>
 	<code><a href="https://golang.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/go.png" alt="Go" title="Go"/></a></code>
 	<code><a href="https://isocpp.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c++.png" alt="C++" title="C++"/></a></code>
+	<code><a href="https://www.terraform.io/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/terraform.png" alt="Terraform" title="Terraform"/></a></code>
 </div>
 
 ### 📊 GitHub Stats (made using [github-readme-stats](https://github.com/stats-organization/github-readme-stats))
