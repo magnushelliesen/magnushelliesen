@@ -16,7 +16,7 @@ I also have a [Google Cloud Platform project that I manage using Terraform](http
 
 ### 🚀 Selected projects
 - Neural network
-   - [Streamlit app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) that uses a pre-trained instance of a home written neural network to recognize handwritten digits on the fly
+   - [Streamlit app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) that uses a pre-trained instance of a home written neural network to recognize handwritten digits
    - [Neural network](https://github.com/magnushelliesen/neural-network) written from first principles, using linear algebra-functionality from NumPy
    - [Terraform repo](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) that manages Cloud Run, Storage Bucket, and IAM-roles
 - [Mandelbrot (set)-calculator](https://github.com/magnushelliesen/mandelbrot-calculator) that integrates Rust and Python using Maturin to let Rust do the heavy lifting 
