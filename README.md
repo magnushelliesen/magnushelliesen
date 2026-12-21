@@ -19,7 +19,7 @@ I also have a [Google Cloud Platform project managed using Terraform](https://gi
 
 ---
 
-## 🚀 Selected Projects
+## 🚀 Selected projects
 
 ### 🧠 Neural network
 
@@ -42,7 +42,7 @@ I also have a [Google Cloud Platform project managed using Terraform](https://gi
 
 ---
 
-## 💻 Tech Stack
+## 💻 Tech stack
 
 ### Languages
 
@@ -98,7 +98,7 @@ I also have a [Google Cloud Platform project managed using Terraform](https://gi
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub stats
 
 Stats generated using [github-readme-stats](https://github.com/stats-organization/github-readme-stats).
 
