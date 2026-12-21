@@ -12,7 +12,7 @@ I also have a [Google Cloud Platform project managed using Terraform](https://gi
 - 🐍 Python is my primary programming language.
 - 🦀 I'm learning Rust.
 - 🐹 I'm learning Go.
-- 🦒 I once hand-fed a wild giraffe.
+- 🦒 I once hand-fed a giraffe (a wild one, free to roam as it saw fit).
 
 > [!NOTE]
 > Everything committed to repositories on my personal GitHub account is developed in my own time. Everything I do at work is committed to repositories belonging to that organization's account. Some of those repositories are public, but most are private.
