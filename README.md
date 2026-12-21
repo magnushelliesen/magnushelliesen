@@ -25,7 +25,7 @@ I also have a [Google Cloud Platform project managed using Terraform](https://gi
 
 - [Neural network](https://github.com/magnushelliesen/neural-network) – Written from first principles, using pen and paper and linear algebra functionality from NumPy.
 - [Handwritten digit recognizer app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) – A Streamlit app that uses a pre-trained instance of the neural network above to recognize handwritten digits.
-- [Terraform repository](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) – Manages Cloud Run, Cloud Storage, and IAM roles for the Streamlit app above. Will be expanded to manage any other cloud-stuff the future might hold.
+- [Terraform repository](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) – Manages Cloud Run, Cloud Storage, and IAM roles for the Streamlit app above. Will be expanded to manage any additional cloud-stuff the future might hold.
 
 ### 🔬 Simulations and numerical computing
 
