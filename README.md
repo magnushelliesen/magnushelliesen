@@ -18,7 +18,7 @@ I also have a [Google Cloud Platform project that I manage using Terraform](http
 - Stuff related to Neural network
    - [Neural network](https://github.com/magnushelliesen/neural-network) written from first principles, using pen and paper and linear algebra-functionality from NumPy
    - [Streamlit app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) that uses a pre-trained instance of a neural network above to recognize handwritten digits
-   - [Terraform repo](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) that manages Cloud Run, Storage Bucket, and IAM-roles for Streamlit app above
+   - [Terraform repo](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) that manages Cloud Run, Storage, and IAM-roles for Streamlit app above
 - [Mandelbrot (set)-calculator](https://github.com/magnushelliesen/mandelbrot-calculator) that integrates Rust and Python using Maturin to let Rust do the heavy lifting 
 - [N body-simulator](https://github.com/magnushelliesen/n-body-simulator) that allows for simulating Newtonian gravity, at least approximately
 - [Monte Carlo-simulator](https://github.com/magnushelliesen/monte-carlo-simulator) that allows for joint simulation of time series that co-vary
