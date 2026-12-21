@@ -75,6 +75,6 @@ I also have a [Google Cloud Platform project that I manage using Terraform](http
   <img src="./profile/top-langs.svg" height="165"/>
 </p>
 
-> [!NOTE]
+> [!TIP]
 > 1. Stats cover my own repos only, stuff commited at work ain't counted
 > 2. _Most Used Languages_ stats exclude `.ipynb` files, because they contain text, results and metadata, in addition to actual code, skewing the stats completely
