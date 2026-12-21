@@ -6,13 +6,13 @@ Welcome to my private GitHub account!
 I've been learing coding since around 2010, through work, my own projects, and some courses.
 I mostly use Python, but I'm also looking into learing one or two compiled languages. To that end, I'm exploring Rust and Go (though I'm aware the former is supposedly difficult, so we'll see 😇).
 
-* 🌍 I'm based in Oslo, Norway ⛰️🇳🇴
-* 🧠 I'm learning Rust and Go, but I'm a _complete beginner_ at this stage 👶🍼
-* ⚡ I once hand-fed a giraffe, a wild one, that could roam freely 🫴🦒
+* I'm based in Oslo, Norway 📍⛰️🇳🇴
+* I'm learning Rust and Go, but I'm a _complete beginner_ at this stage 👶🍼
+* I once hand-fed a giraffe, a wild one, that could roam freely 🫴🦒
 
 
 > [!NOTE]  
-> Everything committed to repos on my private GitHub account is developed _**in my own time**_. Everything I do at work is committed to repos belonging to that organization's account, some of which are public, but most of which are private.
+> Everything committed to repositories on my private GitHub account is developed _**in my own time**_. Everything I do at work is committed to repositories belonging to that organization's account, some of which are public, but most of which are private.
 
 ### 🚀 Projects
 - [Streamlit app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) that uses a pre-trained instance of a home written neural network to recognize handwritten digits on the fly
