@@ -1,80 +1,117 @@
-Greetings 👋 I'm Magnus
-=================================
+# 👋 Greetings, I'm Magnus!
 
-Welcome to my private GitHub account!
+Welcome to my personal GitHub account!
 
-I've been learning coding since around 2010, through work, my own projects, and some courses.
-I mostly use Python, but I'm also looking into learning one or two compiled languages. To that end, I'm exploring Rust and Go (though I'm aware the former is supposedly difficult, so we'll see 😇).
-I also have a [Google Cloud Platform project that I manage using Terraform](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform), with plan and apply via GitHub Actions.
+I've been learning to code since around 2010 through work, personal projects, and courses.
 
-* I'm based in Oslo, Norway 📍⛰️🇳🇴
-* I'm learning Rust and Go, but I'm a _complete beginner_ at this stage 👶🍼
-* I once hand-fed a giraffe, a wild one, that could roam freely 🫴🦒
+I mostly use Python, but I'm also exploring one or two compiled languages. I'm currently learning Rust and Go, and I'm a complete beginner in both. Let's see how that goes! 😇
 
-> [!NOTE]  
-> Everything committed to repositories on my private GitHub account is developed _**in my own time**_. Everything I do at work is committed to repositories belonging to that organization's account, some of which are public, but most of which are private.
+I also have a [Google Cloud Platform project managed using Terraform](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform), with plan and apply workflows handled through GitHub Actions.
 
-### 🚀 Selected projects
-- Stuff related to Neural network
-   - [Neural network](https://github.com/magnushelliesen/neural-network) written from first principles, using pen and paper and linear algebra-functionality from NumPy
-   - [Streamlit app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) that uses a pre-trained instance of a neural network above to recognize handwritten digits
-   - [Terraform repo](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) that manages Cloud Run, Storage, and IAM-roles for Streamlit app above
-- [Mandelbrot (set)-calculator](https://github.com/magnushelliesen/mandelbrot-calculator) that integrates Rust and Python using Maturin to let Rust do the heavy lifting 
-- [N body-simulator](https://github.com/magnushelliesen/n-body-simulator) that allows for simulating Newtonian gravity, at least approximately
-- [Monte Carlo-simulator](https://github.com/magnushelliesen/monte-carlo-simulator) that allows for joint simulation of time series that co-vary
+- 📍 Based in Oslo, Norway 🇳🇴
+- 🐍 Python is my primary programming language.
+- 🦀 I'm learning Rust.
+- 🐹 I'm learning Go.
+- 🦒 I once hand-fed a wild giraffe that could roam freely!
 
-### 🌐 Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/magge1984) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/magnus-helliesen)
+> [!NOTE]
+> Everything committed to repositories on my personal GitHub account is developed in my own time. Everything I do at work is committed to repositories belonging to that organization's account. Some of those repositories are public, but most are private.
 
-### 💻 Tech Stack
-<div >
-	<code><a href="https://restfulapi.net/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/rest.png" alt="REST" title="REST"/></a></code>
-	<code><a href="https://git-scm.com/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" alt="Git" title="Git"/></a></code>
-	<code><a href="https://github.com/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/github.png" alt="GitHub" title="GitHub"/></a></code>
-	<code><a href="https://github.com/features/actions"><img width="35" src="https://avatars.githubusercontent.com/u/44036562?s=200&v=4" alt="GitHub Actions" title="GitHub Actions"/></a></code>
-	<code><a href="https://www.vim.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/vim.png" alt="Vim" title="Vim"/></a></code>
-	<code><a href="https://code.visualstudio.com/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/visual_studio_code.png" alt="Visual Studio Code" title="Visual Studio Code"/></a></code>
-	<!-- <code><a href="https://www.eclipse.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/eclipse.png" alt="eclipse" title="eclipse"/></a></code> -->
-	<code><a href="https://jupyter.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/jupyter_notebook.png" alt="Jupyter Notebook" title="Jupyter Notebook"/></a></code>
-	<code><a href="https://www.python.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" alt="Python" title="Python"/></a></code>
-	<code><a href="https://docs.pytest.org/en/7.1.x/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pytest.png" alt="pytest" title="pytest"/></a></code>
-	<code><a href="https://numpy.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/numpy.png" alt="NumPy" title="NumPy"/></a></code>
-	<code><a href="https://pandas.pydata.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pandas.png" alt="Pandas" title="Pandas"/></a></code>
-	<code><a href="https://pola.rs/"><img width="35" src="https://avatars.githubusercontent.com/u/83768144?s=200&v=4" alt="Polars" title="Polars"/></a></code>
-	<code><a href="https://streamlit.io/"><img width="35" src="https://streamlit.io/images/brand/streamlit-mark-color.png" alt="Streamlit" title="Streamlit"/></a></code>
-	<code><a href="https://matplotlib.org/"><img width="35" src="https://avatars.githubusercontent.com/u/215947?s=200&v=4" alt="Matplotlib" title="Matplotlib"/></a></code>
-	<code><a href="https://scipy.org/"><img width="35" src="https://raw.githubusercontent.com/scipy/scipy/main/doc/source/_static/logo.svg" alt="SciPy" title="SciPy"/></a></code>
- 	<code><a href="https://scikit-learn.org/stable/"><img width="35" src="https://avatars.githubusercontent.com/u/17349883?s=200&v=4" alt="scikit-learn" title="scikit-learn"/></a></code>
-	<code><a href="https://docs.pydantic.dev/latest/"><img width="35" src="https://pydantic.dev/favicon/favicon.ico" alt="Pydantic" title="Pydantic"/></a></code>
-	<code><a href="https://docs.pydantic.dev/latest/concepts/ai_integration/"><img width="35" src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/pydanticai/default.svg" alt="Pydantic AI" title="Pydantic AI"/></a></code>
-	<code><a href="https://www.langchain.com/"><img width="35" src="https://raw.githubusercontent.com/langchain-ai/.github/main/profile/logo-dark.svg" alt="LangChain" title="LangChain"/></a></code>
-	<code><a href="http://www.duckdb.org/"><img width="35" src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/logos/duckdb-umoj5fxu8w5pzg7d0js9.png/duckdb-kz05ottxukbgvmp8c3bpi.png?_a=DAJFJtWIZAAC" alt="DuckDB" title="DuckDB"/></a></code>
-	<code><a href="https://www.gnu.org/software/bash/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/bash.png" alt="bash" title="bash"/></a></code>
-	<code><a href="https://www.docker.com/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" alt="Docker" title="Docker"/></a></code>
-	<code><a href="https://en.wikipedia.org/wiki/CI/CD"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ci_cd.png" alt="CI/CD" title="CI/CD"/></a></code>
-	<code><a href="https://cloud.google.com/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/gcp.png" alt="GCP" title="GCP"/></a></code>
-	<code><a href="https://azure.microsoft.com/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/microsoft_azure.png" alt="Microsoft Azure" title="Microsoft Azure"/></a></code>
-	<code><a href="https://spark.apache.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/apache_spark.png" alt="Apache Spark" title="Apache Spark"/></a></code>
-	<code><a href="https://databricks.com/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/databricks.png" alt="Databricks" title="Databricks"/></a></code>
-	<code><a href="https://mlflow.org/"><img width="35" src="https://avatars.githubusercontent.com/u/61449322?v=4" alt="MLflow" title="MLflow"/></a></code>
-	<code><a href="https://www.mathworks.com/products/matlab.html"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/matlab.png" alt="MATLAB" title="MATLAB"/></a></code>
-	<code><a href="https://www.selenium.dev/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/selenium.png" alt="Selenium" title="Selenium"/></a></code>
-	<!-- <code><a href="https://www.microsoft.com/en-us/windows"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/windows.png" alt="Windows" title="Windows"/></a></code> -->
-	<code><a href="https://www.linux.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/linux.png" alt="Linux" title="Linux"/></a></code>
-	<code><a href="https://ubuntu.com/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ubuntu.png" alt="Ubuntu" title="Ubuntu"/></a></code>
-	<code><a href="https://www.microsoft.com/en-us/power-platform/products/power-bi"><img width="35" src="https://avatars.githubusercontent.com/u/42988494?s=200&v=4" alt="Power BI" title="Power BI"/></a></code>
-	<code><a href="https://www.rust-lang.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/rust.png" alt="Rust" title="Rust"/></a></code>
-	<code><a href="https://golang.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/go.png" alt="Go" title="Go"/></a></code>
-	<code><a href="https://isocpp.org/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c++.png" alt="C++" title="C++"/></a></code>
-	<code><a href="https://www.terraform.io/"><img width="35" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/terraform.png" alt="Terraform" title="Terraform"/></a></code>
-</div>
+---
 
-### 📊 GitHub Stats (made using [github-readme-stats](https://github.com/stats-organization/github-readme-stats))
+## 🚀 Selected Projects
+
+### 🧠 Neural networks
+
+- [Neural network](https://github.com/magnushelliesen/neural-network) – Written from first principles, using pen and paper and linear algebra functionality from NumPy.
+- [Handwritten digit recognizer app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) – A Streamlit app that uses a pre-trained instance of the neural network above to recognize handwritten digits.
+- [Terraform repository](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) – Manages Cloud Run, Cloud Storage, and IAM roles for the Streamlit app above.
+
+### 🔬 Simulations and numerical computing
+
+- [Mandelbrot set calculator](https://github.com/magnushelliesen/mandelbrot-calculator) – Integrates Rust and Python using Maturin, letting Rust do the computationally intensive work.
+- [N-body simulator](https://github.com/magnushelliesen/n-body-simulator) – Simulates Newtonian gravitational interactions, at least approximately.
+- [Monte Carlo simulator](https://github.com/magnushelliesen/monte-carlo-simulator) – Jointly simulates time series that co-vary.
+
+---
+
+## 🌐 Socials
+
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/magge1984)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/magnus-helliesen)
+
+---
+
+## 💻 Tech Stack
+
+### Languages
+
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)](https://golang.org/)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+
+### Data Science & Machine Learning
+
+[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Polars](https://img.shields.io/badge/Polars-CD792C?logo=polars&logoColor=white)](https://pola.rs/)
+[![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)](https://scipy.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/stable/)
+[![MLflow](https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white)](https://mlflow.org/)
+[![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)](https://docs.pydantic.dev/latest/)
+[![Pydantic AI](https://img.shields.io/badge/Pydantic_AI-E92063?logo=pydantic&logoColor=white)](https://docs.pydantic.dev/latest/concepts/ai_integration/)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)](https://www.langchain.com/)
+[![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)](http://www.duckdb.org/)
+
+### Applications & Visualization
+
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=plotly&logoColor=white)](https://matplotlib.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)](https://www.microsoft.com/en-us/power-platform/products/power-bi)
+[![REST](https://img.shields.io/badge/REST-005571?logo=fastapi&logoColor=white)](https://restfulapi.net/)
+[![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?logo=mathworks&logoColor=white)](https://www.mathworks.com/products/matlab.html)
+
+### Development Tools & Practices
+
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/en/7.1.x/)
+[![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)](https://www.selenium.dev/)
+[![Vim](https://img.shields.io/badge/Vim-019733?logo=vim&logoColor=white)](https://www.vim.org/)
+[![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?logo=githubactions&logoColor=white)](https://en.wikipedia.org/wiki/CI/CD)
+
+### Cloud, Infrastructure & Data Platforms
+
+[![Google Cloud Platform](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=white)](https://cloud.google.com/)
+[![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
+[![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)](https://www.terraform.io/)
+[![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?logo=apachespark&logoColor=white)](https://spark.apache.org/)
+[![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)](https://databricks.com/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](https://www.linux.org/)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/)
+
+---
+
+## 📊 GitHub Stats
+
+Stats generated using [github-readme-stats](https://github.com/stats-organization/github-readme-stats).
+
 <p align="left">
-  <!-- <img src="./profile/stats.svg" height="165"/> !-->
-  <img src="./profile/top-langs.svg" height="165"/>
+  <!-- Uncomment this if you generate and commit the stats.svg file. -->
+  <!-- <img src="./profile/stats.svg" height="165" alt="GitHub statistics"> -->
+  <img src="./profile/top-langs.svg" height="165" alt="Most used languages">
 </p>
 
 > [!TIP]
-> 1. Stats cover my own repos only, stuff commited at work ain't counted
-> 2. _Most Used Languages_ stats exclude `.ipynb` files, because they contain text, results and metadata, in addition to actual code, skewing the stats completely
+> 1. Stats cover my own repositories only; stuff committed at work isn't counted.
+> 2. The *Most Used Languages* stats exclude `.ipynb` files because they contain text, results, and metadata in addition to actual code, which can skew the statistics.
+
+---
+
+*Thanks for stopping by!*
