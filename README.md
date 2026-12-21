@@ -3,18 +3,18 @@ Greetings 👋 I'm Magnus
 
 Welcome to my private GitHub account!
 
-I've been learing coding since around 2010, through work, my own projects, and some courses.
-I mostly use Python, but I'm also looking into learing one or two compiled languages. To that end, I'm exploring Rust and Go (though I'm aware the former is supposedly difficult, so we'll see 😇).
+I've been learning coding since around 2010, through work, my own projects, and some courses.
+I mostly use Python, but I'm also looking into learning one or two compiled languages. To that end, I'm exploring Rust and Go (though I'm aware the former is supposedly difficult, so we'll see 😇).
+I also have a [Google Cloud Platform project that I manage using Terraform](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform), with plan and apply via GitHub Actions.
 
 * I'm based in Oslo, Norway 📍⛰️🇳🇴
 * I'm learning Rust and Go, but I'm a _complete beginner_ at this stage 👶🍼
 * I once hand-fed a giraffe, a wild one, that could roam freely 🫴🦒
 
-
 > [!NOTE]  
 > Everything committed to repositories on my private GitHub account is developed _**in my own time**_. Everything I do at work is committed to repositories belonging to that organization's account, some of which are public, but most of which are private.
 
-### 🚀 Projects
+### 🚀 Selected projects
 - [Streamlit app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) that uses a pre-trained instance of a home written neural network to recognize handwritten digits on the fly
 - [Neural network](https://github.com/magnushelliesen/neural-network) written from first principles, using linear algebra-functionality from NumPy
 - [Mandelbrot (set)-calculator](https://github.com/magnushelliesen/mandelbrot-calculator) that integrates Rust and Python using Maturin to let Rust do the heavy lifting 
