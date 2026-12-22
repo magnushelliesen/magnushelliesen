@@ -2,9 +2,9 @@
 
 Welcome to my personal GitHub account!
 
-I've been learning to code since around 2010 through work, personal projects, and courses.
+I've been learning to code since around 2010, through work, personal projects, and courses.
 
-I mostly use Python, but I'm also exploring one or two compiled languages. I'm currently learning Rust and Go, and I'm a complete beginner in both. Let's see how that goes! 😇
+I mostly use Python, but I'm also exploring a couple of compiled languages. I'm currently learning Rust and Go, and I'm still a complete beginner in both. Let's see how that goes! 😇
 
 I also have a [Google Cloud Platform project managed using Terraform](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform), with plan and apply workflows handled through GitHub Actions.
 
@@ -15,7 +15,7 @@ I also have a [Google Cloud Platform project managed using Terraform](https://gi
 - 🦒 I once hand-fed a giraffe. A wild one, free to roam the African savannas as it pleased.
 
 > [!NOTE]
-> Everything committed to repositories on my personal GitHub account is developed in my own time. Everything I do at work is committed to repositories belonging to that organization's account. Some of those repositories are public, but most are private.
+> Everything I commit to repositories on my personal GitHub account is developed in my own time. Everything I do at work is committed to repositories belonging to that organization's account. Some of those repositories are public, but most are private.
 
 ---
 
@@ -23,15 +23,15 @@ I also have a [Google Cloud Platform project managed using Terraform](https://gi
 
 ### 🧠 Neural network
 
-- [Neural network](https://github.com/magnushelliesen/neural-network) – Written from first principles, using pen and paper and linear algebra functionality from NumPy.
-- [Handwritten digit recognizer app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) – A Streamlit app that uses a pre-trained instance of the neural network above to recognize handwritten digits.
-- [Terraform repository](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) – Manages Cloud Run, Cloud Storage, and IAM roles for the Streamlit app above. Will be expanded to manage any additional cloud-stuff the future might hold.
+- [Neural network](https://github.com/magnushelliesen/neural-network) – Written from first principles, using pen-and-paper derivations and NumPy's linear algebra functionality.
+- [Handwritten digit recognizer app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) – A Streamlit app that uses a pre-trained version of the neural network above to recognize handwritten digits.
+- [Terraform repository](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) – Manages Cloud Run, Cloud Storage, and IAM roles for the Streamlit app above. Will be expanded to manage any additional cloud resources the future might require.
 
 ### 🔬 Simulations and numerical computing
 
 - [Mandelbrot set calculator](https://github.com/magnushelliesen/mandelbrot-calculator) – Integrates Rust and Python using Maturin, letting Rust do the computationally intensive work.
 - [N-body simulator](https://github.com/magnushelliesen/n-body-simulator) – Simulates Newtonian gravitational interactions, at least approximately.
-- [Monte Carlo simulator](https://github.com/magnushelliesen/monte-carlo-simulator) – Jointly simulates time series that co-vary.
+- [Monte Carlo simulator](https://github.com/magnushelliesen/monte-carlo-simulator) – Jointly simulates time series that covary.
 
 ---
 
@@ -109,7 +109,7 @@ Stats generated using [github-readme-stats](https://github.com/stats-organizatio
 </p>
 
 > [!TIP]
-> 1. Stats cover my own repositories only; stuff committed at work isn't counted.
+> 1. Stats cover only my own repositories; stuff committed at work isn't counted.
 > 2. The *Most Used Languages* stats exclude `.ipynb` files because they contain text, results, and metadata in addition to actual code, which can skew the statistics.
 
 ---
