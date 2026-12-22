@@ -4,7 +4,7 @@ Welcome to my personal GitHub account!
 
 I've been learning to code since around 2010, through work, personal projects, and courses.
 
-I mostly use Python, but I'm also exploring a couple of compiled languages. I'm currently learning Rust and Go, and I'm still a complete beginner in both. Let's see how that goes! 😇
+I mostly use Python, but I'm also exploring a couple of compiled languages. I'm currently learning Rust and Go. I'm still a complete beginner in both, so we'll see how that goes! 😇
 
 I also have a [Google Cloud Platform project managed using Terraform](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform), with plan and apply workflows handled through GitHub Actions.
 
