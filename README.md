@@ -23,7 +23,7 @@ I mostly use Python, but I'm also exploring a couple of compiled languages. I'm 
 
 - [Neural network](https://github.com/magnushelliesen/neural-network) – Written from first principles, using pen-and-paper derivations and NumPy's linear algebra functionality.
 - [Handwritten digit recognizer app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) – A Streamlit app that uses a pre-trained version of the neural network above to recognize handwritten digits.
-- [Terraform repository](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) – Manages Cloud Run, Cloud Storage, and IAM roles for the Streamlit app above. Will be expanded to manage any additional cloud resources the future might require.
+- [Terraform repository](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) – Manages Cloud Run, Cloud Storage, and IAM roles for the Streamlit app above. Will be expanded to manage any additional cloud resources the future might bring.
 
 ### 🔬 Simulations and Numerical Computing
 
