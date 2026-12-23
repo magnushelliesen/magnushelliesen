@@ -17,15 +17,15 @@ I mostly use Python, but I'm also exploring a couple of compiled languages. I'm 
 
 ---
 
-## 🚀 Selected projects
+## 🚀 Selected Projects
 
-### 🧠 Neural network
+### 🧠 Neural Network
 
 - [Neural network](https://github.com/magnushelliesen/neural-network) – Written from first principles, using pen-and-paper derivations and NumPy's linear algebra functionality.
 - [Handwritten digit recognizer app](https://github.com/magnushelliesen/handwritten-digit-recognizer-app) – A Streamlit app that uses a pre-trained version of the neural network above to recognize handwritten digits.
 - [Terraform repository](https://github.com/magnushelliesen/magnushelliesen-gcp-project-terraform) – Manages Cloud Run, Cloud Storage, and IAM roles for the Streamlit app above. Will be expanded to manage any additional cloud resources the future might require.
 
-### 🔬 Simulations and numerical computing
+### 🔬 Simulations and Numerical Computing
 
 - [Mandelbrot set calculator](https://github.com/magnushelliesen/mandelbrot-calculator) – Integrates Rust and Python using Maturin, letting Rust do the computationally intensive work.
 - [N-body simulator](https://github.com/magnushelliesen/n-body-simulator) – Simulates Newtonian gravitational interactions, at least approximately.
@@ -40,7 +40,7 @@ I mostly use Python, but I'm also exploring a couple of compiled languages. I'm 
 
 ---
 
-## 💻 Tech stack
+## 💻 Tech Stack
 
 ### Languages
 
@@ -96,7 +96,9 @@ I mostly use Python, but I'm also exploring a couple of compiled languages. I'm 
 
 ---
 
-## 📊 GitHub stats[^1]
+## 📊 GitHub Stats[^1]
+
+[^1]: Stats generated using [github-readme-stats](https://github.com/stats-organization/github-readme-stats).
 
 <p align="left">
   <!-- Uncomment this if you generate and commit the stats.svg file. -->
@@ -107,8 +109,6 @@ I mostly use Python, but I'm also exploring a couple of compiled languages. I'm 
 > [!TIP]
 > 1. Stats cover only my own repositories; stuff committed at work isn't counted.
 > 2. The *Most Used Languages* stats exclude `.ipynb` files because they contain text, results, and metadata in addition to actual code, which can skew the statistics.
-
-[^1]: Stats generated using [github-readme-stats](https://github.com/stats-organization/github-readme-stats).
 
 ---
 
