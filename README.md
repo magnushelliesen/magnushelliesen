@@ -98,8 +98,6 @@ I mostly use Python, but I'm also exploring a couple of compiled languages. I'm 
 
 ## 📊 GitHub stats
 
-Stats generated using [github-readme-stats](https://github.com/stats-organization/github-readme-stats).
-
 <p align="left">
   <!-- Uncomment this if you generate and commit the stats.svg file. -->
   <!-- <img src="./profile/stats.svg" height="165" alt="GitHub statistics"> -->
@@ -109,6 +107,8 @@ Stats generated using [github-readme-stats](https://github.com/stats-organizatio
 > [!TIP]
 > 1. Stats cover only my own repositories; stuff committed at work isn't counted.
 > 2. The *Most Used Languages* stats exclude `.ipynb` files because they contain text, results, and metadata in addition to actual code, which can skew the statistics.
+
+Stats generated using [github-readme-stats](https://github.com/stats-organization/github-readme-stats).
 
 ---
 
